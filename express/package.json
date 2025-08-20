@@ -1,0 +1,22 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "license": "MIT",
+  "scripts": {
+    "start": "nodemon /build/index.js",
+    "build": "npx tsc",
+    "build:watch": "npx tsc -w",
+    "dev": "yarn run build:watch & yarn start"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.9",
+    "@types/express": "^5.0.3",
+    "@types/http-errors": "^2.0.5",
+    "@types/morgan": "^1.9.10",
+    "nodemon": "^3.1.10",
+    "typescript": "^5.9.2"
+  }
+}

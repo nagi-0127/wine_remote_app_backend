@@ -1,0 +1,5 @@
+services:
+  wine-vue-backemd:
+    build:
+      context: .
+      target: dev
